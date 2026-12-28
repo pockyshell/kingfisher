@@ -1,0 +1,36 @@
+window#osd {
+    background-color: #000000;
+    border: 1px solid #3dd1cc;
+    border-radius: 0;
+    padding: 8px 14px;
+}
+
+window#osd #container {
+    margin: 4px;
+}
+
+window#osd image {
+    opacity: 0;
+    min-width: 0;
+    min-height: 0;
+}
+
+window#osd label {
+    color: #ffffff;
+    font-family: Hack;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+window#osd progressbar,
+window#osd trough,
+window#osd progress {
+    min-height: 4px;
+    border: none;
+    border-radius: 0;
+    background-color: #1a1a1a;
+}
+
+window#osd progress {
+    background-color: #3dd1cc;
+}
