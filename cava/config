@@ -1,0 +1,13 @@
+# cava
+
+[input]
+method = pipewire
+source = auto
+
+[output]
+method = noncurses
+orientation = bottom
+channels = stereo
+
+[color]
+foreground = '#3dd1cc'
