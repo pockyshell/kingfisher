@@ -1,0 +1,9 @@
+# swaylock
+
+color=000000
+inside-color=000000
+ring-color=ffffff
+text-color=ffffff
+
+key-hl-color=3dd1cc
+caps-lock-key-hl-color=3dd1cc
